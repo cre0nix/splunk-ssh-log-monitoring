@@ -1,6 +1,3 @@
-# splunk-ssh-log-monitoring
-SSH Log Monitoring Dashboard built with Splunk &amp; SPL - Detect brute-force, invalid logins, and attacker geo-location
-
 # SSH Log Monitoring with Splunk
 
 A Security Operations Centre (SOC) project focused on monitoring SSH authentication activity, identifying suspicious login patterns, and visualising potential brute-force attacks using Splunk Enterprise.
