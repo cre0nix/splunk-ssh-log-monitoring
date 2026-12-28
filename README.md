@@ -2,7 +2,7 @@
 
 A Security Operations Centre (SOC) project focused on monitoring SSH authentication activity, identifying suspicious login patterns, and visualising potential brute-force attacks using Splunk Enterprise.
 
-![SSH Monitoring Dashboard](screenshots/dashboard.png)
+![SSH Monitoring Dashboard](dashboard.png)
 
 ---
 
